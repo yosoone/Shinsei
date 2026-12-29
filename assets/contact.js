@@ -17,6 +17,11 @@
   };
   function say(t) { msg.textContent = t; }
 
+  // A link such as contact.html?work=Enso%203%20(2019-KAK-003) fills in 'Which work'
+  // (used by 'Make an offer' on enso.yoso.one).
+  var asked = (new URLSearchParams(location.search).get("work") || "").trim().slice(0, 160);
+  if (asked) { F["work"].value = asked; F["topic"].value = "work"; }
+
   cf.addEventListener("submit", function (e) {
     e.preventDefault();
     var name = F["name"].value.trim(), email = F["email"].value.trim(), text = F["message"].value.trim();
