@@ -30,8 +30,6 @@ A plain HTML and CSS site for the Shinsei series of paintings and scrolls. It ne
 - `home: true` shows it on the home page
 - `note`: an optional sentence shown in the full-screen view
 
-Delete the placeholder entries once real works are in.
-
 ## Publish on GitHub Pages
 
 1. Create a new repository on GitHub, for example `shinsei`.
@@ -43,7 +41,7 @@ To use your own domain, add it under **Settings → Pages → Custom domain** an
 
 ## Still to fill in
 
-- Real works and photos in `assets/works.js` and `images/`
+- Year, medium and size of the works in `assets/works.js`, where still missing
 - Email and Instagram in `contact.html`
 - Full texts of the research notes, once each is cleared for publication
 
