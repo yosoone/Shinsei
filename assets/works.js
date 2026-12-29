@@ -8,18 +8,14 @@
   ratio:  width / height of the photo, e.g. 0.33 for a tall scroll, 1.25 for a wide painting
   home:   true to show the piece on the home page (pick two or three)
 
-  Each work has its own record in the vault (Artwork/Shinsei). Never add owners, prices or folder paths:
-  this site is public.
+  The entries below are placeholders. Replace them with the real works.
 */
 window.SHINSEI_WORKS = [
-  { type: "scroll", title: "Austria", year: "", medium: "Hanging scroll", size: "", image: "austria.jpg", ratio: 0.258,
-    note: "A cloud of grey and black ink on a tall, narrow sheet of pale, flecked paper. It holds areas of fine gold and one small, solid patch of gold. Two curved tide lines cross the paper, one above the ink and one below.", home: true },
-  { type: "painting", title: "Shinsei 01", year: "", medium: "Original Shinsei Seeds, work on paper", size: "", image: "shinsei-01.jpg", ratio: 0.678,
-    note: "A small gold disc with a pale, broken rim sits inside a darker ring with a gold sheen. Around it, dark ink spreads to an irregular edge and breaks into fine specks.", home: true },
-  { type: "painting", title: "Shinsei 02", year: "", medium: "Original Shinsei Seeds, work on paper", size: "", image: "shinsei-02.jpg", ratio: 0.679,
-    note: "A round, pale grey stain with a feathered edge, just below the middle of a cream sheet with rough, uncut edges. Its centre has a faint yellow tint." },
-  { type: "painting", title: "Shinsei 03", year: "", medium: "Original Shinsei Seeds, work on paper", size: "", image: "shinsei-03.jpg", ratio: 0.679,
-    note: "A soft, broken ring of pale grey ink around a lighter, mottled centre. The ring is darkest at the upper left and at the foot." },
-  { type: "painting", title: "Love", year: "c. 2011", medium: "Work on paper", size: "", image: "love.jpg", ratio: 0.909,
-    note: "Among the first works of Shinsei. A splash of black near the centre of a large white sheet, its drops scattered above and to the right, with a round patch of gold at its heart.", home: true }
+  { type: "scroll",   title: "Scroll I",    year: "", medium: "Sumi on washi, hanging scroll", size: "", image: "", ratio: 0.33, note: "", home: true },
+  { type: "scroll",   title: "Scroll II",   year: "", medium: "Sumi on washi, hanging scroll", size: "", image: "", ratio: 0.33, note: "", home: true },
+  { type: "scroll",   title: "Scroll III",  year: "", medium: "Sumi on washi, hanging scroll", size: "", image: "", ratio: 0.33, note: "" },
+  { type: "scroll",   title: "Scroll IV",   year: "", medium: "Sumi on washi, hanging scroll", size: "", image: "", ratio: 0.33, note: "" },
+  { type: "painting", title: "Painting I",  year: "", medium: "Sumi on washi",                 size: "", image: "", ratio: 1.25, note: "", home: true },
+  { type: "painting", title: "Painting II", year: "", medium: "Sumi on washi",                 size: "", image: "", ratio: 0.8,  note: "" },
+  { type: "painting", title: "Painting III",year: "", medium: "Sumi on washi",                 size: "", image: "", ratio: 1,    note: "" }
 ];
