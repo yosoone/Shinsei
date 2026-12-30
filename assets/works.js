@@ -20,6 +20,6 @@ window.SHINSEI_WORKS = [
     note: "A round, pale grey stain with a feathered edge, just below the middle of a cream sheet with rough, uncut edges. Its centre has a faint yellow tint." },
   { type: "painting", title: "Shinsei 03", year: "", medium: "Original Shinsei Seeds, work on paper", size: "", image: "shinsei-03.jpg", ratio: 0.679,
     note: "A soft, broken ring of pale grey ink around a lighter, mottled centre. The ring is darkest at the upper left and at the foot." },
-  { type: "painting", title: "Love", year: "c. 2011", medium: "Work on paper", size: "", image: "love.jpg", ratio: 0.909,
-    note: "Among the first works of Shinsei. A splash of black near the centre of a large white sheet, its drops scattered above and to the right, with a round patch of gold at its heart.", home: true }
+  { type: "painting", title: "Love 愛", year: "c. 2011", medium: "Sumi ink and gold paint on paper", size: "", image: "love.jpg", ratio: 0.909,
+    note: "The first of the Shinsei works. It came from a realisation during Reiki practice. A splash of black near the centre of a large white sheet, its drops scattered above and to the right, with a round patch of gold paint at its heart.", home: true }
 ];
